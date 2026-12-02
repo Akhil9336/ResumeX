@@ -1,0 +1,73 @@
+/* Responsive Breakpoints */
+
+@media (max-width: 1120px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .dashboard-split,
+  .matching-setup-grid,
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .steps-grid,
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .sidebar {
+    transform: translateX(-100%);
+  }
+  .sidebar.open {
+    transform: translateX(0);
+  }
+  .sidebar-overlay.open {
+    display: block;
+  }
+  .main-area {
+    margin-left: 0;
+  }
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+  .hero-grid,
+  .auth-wrapper {
+    grid-template-columns: 1fr;
+  }
+  .auth-brand-panel {
+    display: none;
+  }
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .landing-links {
+    display: none;
+  }
+  .hero-title {
+    font-size: 2.15rem;
+  }
+  .kpi-grid,
+  .features-grid,
+  .steps-grid,
+  .tech-grid,
+  .preview-kpi-row {
+    grid-template-columns: 1fr;
+  }
+  .topbar {
+    padding: 0 16px;
+  }
+  .page-content {
+    padding: 18px 16px 32px;
+  }
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

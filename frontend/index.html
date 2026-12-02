@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ResumeX — AI-Powered Resume Analyzer & Candidate Matching System</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="landing-nav">
+    <div class="container landing-nav-inner">
+      <a href="/" class="brand-logo">
+        <span class="brand-mark">RX</span>
+        <span>ResumeX</span>
+      </a>
+
+      <nav class="landing-links" aria-label="Primary Navigation">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="landing-actions">
+        <a href="pages/login.html" class="btn btn-ghost">Login</a>
+        <a href="pages/register.html" class="btn btn-primary">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="home">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-eyebrow">
+            <i data-lucide="sparkles" style="width:15px;height:15px;"></i>
+            Explainable Recruitment Decision Support
+          </span>
+          <h1 class="hero-title">Smarter Hiring Starts With Better Insights.</h1>
+          <p class="hero-subtitle">
+            Analyze resumes, discover candidate skills and identify relevant job matches with intelligent resume analytics.
+          </p>
+          <div class="hero-cta">
+            <a href="pages/register.html" class="btn btn-primary btn-lg">
+              Get Started
+              <i data-lucide="arrow-right" style="width:18px;height:18px;"></i>
+            </a>
+            <a href="#features" class="btn btn-outline btn-lg">Explore Features</a>
+          </div>
+          <div class="hero-trust">
+            <span><i data-lucide="shield-check" style="width:16px;height:16px;color:var(--success);"></i> Human-in-the-loop scoring</span>
+            <span><i data-lucide="file-text" style="width:16px;height:16px;color:var(--primary);"></i> Multi-PDF NLP parsing</span>
+            <span><i data-lucide="bar-chart-2" style="width:16px;height:16px;color:var(--secondary);"></i> Transparent breakdowns</span>
+          </div>
+        </div>
+
+        <!-- Professional Dashboard Preview -->
+        <div class="preview-window" aria-label="ResumeX Dashboard Preview">
+          <div class="preview-topbar">
+            <div class="preview-dots"><i></i><i></i><i></i></div>
+            <span>ResumeX • Candidate Matching Overview</span>
+            <span class="badge badge-success">Live Analytics</span>
+          </div>
+          <div class="preview-content">
+            <div class="preview-kpi-row">
+              <div class="preview-kpi">
+                <span>Resumes Parsed</span>
+                <strong>PDF + NLP</strong>
+              </div>
+              <div class="preview-kpi">
+                <span>TF-IDF Engine</span>
+                <strong>Cosine Sim</strong>
+              </div>
+              <div class="preview-kpi">
+                <span>Skill Weights</span>
+                <strong>60 / 15 / 25</strong>
+              </div>
+            </div>
+            <div class="preview-match-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <strong style="font-size:0.88rem;">Explainable Ranking Preview</strong>
+                <span class="badge badge-primary">Decision Support</span>
+              </div>
+              <div class="preview-match-row">
+                <div>
+                  <div class="fw-600">Rank #1 • Senior Backend Engineer</div>
+                  <div class="text-xs text-muted">Required &amp; Preferred Skill Coverage + TF-IDF</div>
+                </div>
+                <span class="badge badge-success">Matched Skills</span>
+              </div>
+              <div class="preview-match-row">
+                <div>
+                  <div class="fw-600">Skill Gap &amp; Missing Requirements</div>
+                  <div class="text-xs text-muted">Clear visibility into missing required skills</div>
+                </div>
+                <span class="badge badge-warning">Gap Audit</span>
+              </div>
+              <div class="preview-match-row">
+                <div>
+                  <div class="fw-600">Downloadable PDF Candidate Report</div>
+                  <div class="text-xs text-muted">Full formula, components &amp; limitations</div>
+                </div>
+                <span class="badge badge-secondary">Export PDF</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section-block alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built for Transparent, Evidence-Based Recruiting</h2>
+          <p>Every workflow in ResumeX is engineered to surface verifiable skills and explainable matching indicators—never black-box rejections.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon"><i data-lucide="upload-cloud"></i></div>
+            <h3>Multi-PDF Resume Ingestion</h3>
+            <p>Drag-and-drop single or batch PDF uploads with PyMuPDF extraction, duplicate hashing, and clear alerts for scanned or empty PDFs.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i data-lucide="cpu"></i></div>
+            <h3>Technical NLP &amp; Skill Extraction</h3>
+            <p>Preserves programming terms like C++, C#, Node.js, and Scikit-learn while extracting emails, education, experience, and projects.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i data-lucide="git-compare"></i></div>
+            <h3>Hybrid ML Matching Engine</h3>
+            <p>Combines Required Skill Coverage (60%), Preferred Skill Coverage (15%), and TF-IDF Cosine Similarity (25%) for ranked comparisons.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i data-lucide="list-checks"></i></div>
+            <h3>Matched &amp; Missing Skill Audits</h3>
+            <p>See exactly which required and preferred skills each candidate demonstrates and where gaps exist before scheduling interviews.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i data-lucide="bar-chart-3"></i></div>
+            <h3>Interactive Recruitment Analytics</h3>
+            <p>Explore score distributions, top technical skills, upload trends, and job-level pipelines with Chart.js visualizations.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i data-lucide="file-down"></i></div>
+            <h3>Audit-Ready PDF Reports</h3>
+            <p>Export structured candidate profiles and ranked job shortlists complete with score formulas and responsible-AI limitations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <h2>How ResumeX Works</h2>
+          <p>From raw PDF resumes to explainable candidate rankings in four transparent steps.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>Upload PDF Resumes</h3>
+            <p class="text-sm text-muted">Upload one or multiple candidate PDFs. Files are validated, hashed, and safely parsed with PyMuPDF.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>Define Job Requirements</h3>
+            <p class="text-sm text-muted">Create job descriptions specifying required skills, preferred skills, experience, and location.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>Run ML Matching</h3>
+            <p class="text-sm text-muted">Compute TF-IDF cosine similarity alongside required and preferred skill coverage scores on the backend.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">4</span>
+            <h3>Review &amp; Export Reports</h3>
+            <p class="text-sm text-muted">Inspect ranked candidates, verify skill evidence, and export PDF reports for hiring teams.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Stack & Benefits / About -->
+    <section id="about" class="section-block alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Architecture, Technology Stack &amp; Responsible Hiring</h2>
+          <p>ResumeX is built as a decision-support assistant. It never uses protected attributes and never automatically accepts or rejects applicants.</p>
+        </div>
+        <div class="tech-grid">
+          <div class="tech-pill-card">
+            <h4>FastAPI &amp; SQLAlchemy</h4>
+            <p>Modular REST APIs with JWT authentication, Argon2 password hashing, and strict user-level data isolation.</p>
+          </div>
+          <div class="tech-pill-card">
+            <h4>Scikit-learn &amp; NLTK</h4>
+            <p>Deterministic TF-IDF vectorization, cosine similarity, and technical-term-aware NLP preprocessing.</p>
+          </div>
+          <div class="tech-pill-card">
+            <h4>PyMuPDF &amp; ReportLab</h4>
+            <p>High-accuracy PDF text extraction with untrusted-input guards and clean downloadable PDF reports.</p>
+          </div>
+          <div class="tech-pill-card">
+            <h4>Fairness by Design</h4>
+            <p>Scores are transparent matching indicators—no demographic, age, gender, or photo signals are ever evaluated.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="landing-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-logo" style="color:#FFFFFF;margin-bottom:10px;">
+            <span class="brand-mark">RX</span>
+            <span>ResumeX</span>
+          </div>
+          <p class="text-sm" style="max-width:340px;color:#94A3B8;">
+            AI-Assisted Resume Analyzer &amp; Candidate Matching System built for transparent, human-centered recruitment workflows.
+          </p>
+        </div>
+        <div style="display:flex;gap:48px;flex-wrap:wrap;">
+          <div>
+            <h4 style="color:#FFFFFF;margin-bottom:10px;font-size:0.9rem;">Platform</h4>
+            <div style="display:flex;flex-direction:column;gap:6px;font-size:0.85rem;">
+              <a href="#features">Features</a>
+              <a href="#how-it-works">How It Works</a>
+              <a href="#about">Technology</a>
+            </div>
+          </div>
+          <div>
+            <h4 style="color:#FFFFFF;margin-bottom:10px;font-size:0.9rem;">Account</h4>
+            <div style="display:flex;flex-direction:column;gap:6px;font-size:0.85rem;">
+              <a href="pages/login.html">Recruiter Login</a>
+              <a href="pages/register.html">Create Account</a>
+              <a href="pages/dashboard.html">Dashboard</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>ResumeX Recruitment Decision-Support Platform</span>
+        <span>Designed for explainable, bias-aware candidate evaluation.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener("DOMContentLoaded", () => {
+      if (window.lucide) window.lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
